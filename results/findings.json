@@ -1,0 +1,171 @@
+{
+  "findings": [
+    "On the held-out test period (one reported failure, #4), the best ranking quality came from the Autoencoder (PR-AUC 0.224, ROC-AUC 0.868). Models that raised an alarm inside failure #4's warning/failure window: Isolation Forest, Autoencoder, LSTM autoencoder, Logistic Regression.",
+    "Alarms before the reported start of failure #4 (true early warning): Autoencoder 59 min ahead.",
+    "The supervised Random Forest, trained on a single labelled failure, reached F1 0.567 on the validation period (where its threshold and calibration were tuned) but F1 0.000 on the test period \u2014 evidence that one failure example does not generalise across operating conditions.",
+    "Sensor behaviour is non-stationary: over the 7 months ADWIN raised 88 and Page-Hinkley 85 detections on hourly standardised signals; the most drift-prone signal was model_score (46 detections). Most detections do not coincide with failures, confirming that drift and failure must be treated as different things.",
+    "Isolation Forest: the best strategy by stream F1 was drift\u2192retrain (F1 0.053, 2/3 failures hit, 0.86 false-alarm episodes/day) vs. static F1 0.048 (2/3, 0.89/day) \u2014 adaptation improved on the static model.",
+    "Isolation Forest: drift-triggered retraining used 4 updates vs. 7 for blind periodic retraining (F1 0.053 vs. 0.036; false alarms/day 0.86 vs. 0.84).",
+    "Autoencoder: the best strategy by stream F1 was periodic retrain (F1 0.079, 2/3 failures hit, 0.71 false-alarm episodes/day) vs. static F1 0.044 (2/3, 2.01/day) \u2014 adaptation improved on the static model.",
+    "Autoencoder: drift-triggered retraining used 4 updates vs. 7 for blind periodic retraining (F1 0.018 vs. 0.079; false alarms/day 1.04 vs. 0.71).",
+    "Random Forest: the best strategy by stream F1 was static (F1 0.156, 1/3 failures hit, 0.04 false-alarm episodes/day) vs. static F1 0.156 (1/3, 0.04/day) \u2014 adaptation did not beat the static model.",
+    "Drift detection reacts to failures themselves: 5 adaptation(s) fired while a reported failure was in progress and before its report was released \u2014 autoencoder/drift_recalibrate at 2020-06-06 22:00 (failure #3); autoencoder/drift_retrain at 2020-06-06 22:00 (failure #3); isolation_forest/drift_recalibrate at 2020-06-06 22:00 (failure #3); isolation_forest/drift_retrain at 2020-06-06 22:00 (failure #3); random_forest/rf_adaptive at 2020-06-07 08:00 (failure #3). Adapting at that moment risks teaching the model that faulty behaviour is normal, which is the main practical hazard of drift-triggered adaptation in maintenance.",
+    "Caveat: the stream period contains only three reported failures, so differences of a few hundredths of F1 between strategies are within what a single extra or missed alarm episode can change; they indicate tendencies, not statistically established effects.",
+    "Computational cost is small on a 2-core CPU: Isolation Forest trains in 0.9 s, Autoencoder trains in 5.9 s, LSTM autoencoder trains in 7.0 s; each drift-triggered update costs Isolation Forest 1.2 s, Autoencoder 1.6 s, Random Forest 34.9 s."
+  ],
+  "tables": {
+    "adaptation_effect": [
+      {
+        "base_model": "isolation_forest",
+        "strategy": "static",
+        "f1": 0.0476098316237662,
+        "pr_auc": 0.2338716796692149,
+        "events": "2/3",
+        "false_alarms_per_day": 0.8888323258033726,
+        "d_f1_vs_static": 0.0,
+        "d_far_vs_static": 0.0,
+        "updates": 0,
+        "total_seconds": 3.7749785930000144
+      },
+      {
+        "base_model": "isolation_forest",
+        "strategy": "drift_monitor",
+        "f1": 0.0476098316237662,
+        "pr_auc": 0.2338716796692149,
+        "events": "2/3",
+        "false_alarms_per_day": 0.8888323258033726,
+        "d_f1_vs_static": 0.0,
+        "d_far_vs_static": 0.0,
+        "updates": 0,
+        "total_seconds": 6.311471080000047
+      },
+      {
+        "base_model": "isolation_forest",
+        "strategy": "drift_recalibrate",
+        "f1": 0.0222588623248145,
+        "pr_auc": 0.1863199462319535,
+        "events": "1/3",
+        "false_alarms_per_day": 0.8246897868278714,
+        "d_f1_vs_static": -0.025350969298951698,
+        "d_far_vs_static": -0.06414253897550115,
+        "updates": 5,
+        "total_seconds": 10.630731836999985
+      },
+      {
+        "base_model": "isolation_forest",
+        "strategy": "drift_retrain",
+        "f1": 0.0529958473403203,
+        "pr_auc": 0.132365356267892,
+        "events": "2/3",
+        "false_alarms_per_day": 0.8613426662424435,
+        "d_f1_vs_static": 0.005386015716554102,
+        "d_far_vs_static": -0.02748965956092908,
+        "updates": 4,
+        "total_seconds": 14.580562876000158
+      },
+      {
+        "base_model": "isolation_forest",
+        "strategy": "periodic_retrain",
+        "f1": 0.0355268469923294,
+        "pr_auc": 0.1319115095043904,
+        "events": "2/3",
+        "false_alarms_per_day": 0.8430162265351575,
+        "d_f1_vs_static": -0.012082984631436797,
+        "d_far_vs_static": -0.04581609926821506,
+        "updates": 7,
+        "total_seconds": 16.157684082999822
+      },
+      {
+        "base_model": "autoencoder",
+        "strategy": "static",
+        "f1": 0.0438889696265077,
+        "pr_auc": 0.0679520271649102,
+        "events": "2/3",
+        "false_alarms_per_day": 2.0067451479478207,
+        "d_f1_vs_static": 0.0,
+        "d_far_vs_static": 0.0,
+        "updates": 0,
+        "total_seconds": 5.179890049000051
+      },
+      {
+        "base_model": "autoencoder",
+        "strategy": "drift_monitor",
+        "f1": 0.0438889696265077,
+        "pr_auc": 0.0679520271649102,
+        "events": "2/3",
+        "false_alarms_per_day": 2.0067451479478207,
+        "d_f1_vs_static": 0.0,
+        "d_far_vs_static": 0.0,
+        "updates": 0,
+        "total_seconds": 8.264024731000063
+      },
+      {
+        "base_model": "autoencoder",
+        "strategy": "drift_recalibrate",
+        "f1": 0.0768753874767513,
+        "pr_auc": 0.0620460414717912,
+        "events": "2/3",
+        "false_alarms_per_day": 0.6505886096086542,
+        "d_f1_vs_static": 0.032986417850243595,
+        "d_far_vs_static": -1.3561565383391665,
+        "updates": 4,
+        "total_seconds": 7.822338285000114
+      },
+      {
+        "base_model": "autoencoder",
+        "strategy": "drift_retrain",
+        "f1": 0.0179950513608757,
+        "pr_auc": 0.0317045613580252,
+        "events": "2/3",
+        "false_alarms_per_day": 1.0354438434616609,
+        "d_f1_vs_static": -0.025893918265632,
+        "d_far_vs_static": -0.9713013044861598,
+        "updates": 4,
+        "total_seconds": 14.797857923000038
+      },
+      {
+        "base_model": "autoencoder",
+        "strategy": "periodic_retrain",
+        "f1": 0.0786885245901639,
+        "pr_auc": 0.0797957225016243,
+        "events": "2/3",
+        "false_alarms_per_day": 0.7147311485841553,
+        "d_f1_vs_static": 0.0347995549636562,
+        "d_far_vs_static": -1.2920139993636655,
+        "updates": 7,
+        "total_seconds": 16.924782984000103
+      },
+      {
+        "base_model": "random_forest",
+        "strategy": "rf_static",
+        "f1": 0.15639374425023,
+        "pr_auc": 0.3425213338452187,
+        "events": "1/3",
+        "false_alarms_per_day": 0.036652879414572,
+        "d_f1_vs_static": 0.0,
+        "d_far_vs_static": 0.0,
+        "updates": 0,
+        "total_seconds": 14.603019679999989
+      },
+      {
+        "base_model": "random_forest",
+        "strategy": "rf_adaptive",
+        "f1": 0.1516587677725118,
+        "pr_auc": 0.2481267193967779,
+        "events": "1/3",
+        "false_alarms_per_day": 0.0,
+        "d_f1_vs_static": -0.0047349764777182,
+        "d_far_vs_static": -0.036652879414572,
+        "updates": 6,
+        "total_seconds": 228.383823979
+      }
+    ],
+    "adaptations_during_failures": [
+      "autoencoder/drift_recalibrate at 2020-06-06 22:00 (failure #3)",
+      "autoencoder/drift_retrain at 2020-06-06 22:00 (failure #3)",
+      "isolation_forest/drift_recalibrate at 2020-06-06 22:00 (failure #3)",
+      "isolation_forest/drift_retrain at 2020-06-06 22:00 (failure #3)",
+      "random_forest/rf_adaptive at 2020-06-07 08:00 (failure #3)"
+    ]
+  }
+}

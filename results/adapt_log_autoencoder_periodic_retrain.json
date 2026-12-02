@@ -1,0 +1,65 @@
+[
+  {
+    "timestamp": "2020-05-29T02:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.7052117840000847,
+    "threshold": 3.829969644546509,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  },
+  {
+    "timestamp": "2020-06-12T02:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.4134006029999,
+    "threshold": 31.861665725708008,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  },
+  {
+    "timestamp": "2020-06-26T02:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.6052865760000259,
+    "threshold": 23.799123764038086,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  },
+  {
+    "timestamp": "2020-07-10T02:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.6154675660000066,
+    "threshold": 2.5061068534851074,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  },
+  {
+    "timestamp": "2020-07-24T02:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.4490856580000582,
+    "threshold": 33.36918258666992,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  },
+  {
+    "timestamp": "2020-08-07T02:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.6859731040001407,
+    "threshold": 22.41883087158203,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  },
+  {
+    "timestamp": "2020-08-21T04:00:00",
+    "type": "retrain",
+    "reason": "schedule",
+    "seconds": 1.5906627749998279,
+    "threshold": 104.96876525878906,
+    "base_model": "autoencoder",
+    "strategy": "periodic_retrain"
+  }
+]

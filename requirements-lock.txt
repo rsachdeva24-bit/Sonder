@@ -1,0 +1,19 @@
+# Exact versions the shipped models and results were produced with (Python 3.13).
+# Use this file to load the saved models without version-mismatch warnings:
+#   pip install -r requirements-lock.txt
+# If an exact version is unavailable for your Python, use requirements.txt instead and
+# re-run `python train.py` (about 10 minutes) to regenerate the models locally.
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+river==0.26.1
+shap==0.54.1
+matplotlib==3.11.2
+plotly==7.1.0
+streamlit==1.66.1
+PyYAML==6.0.3
+joblib==1.6.0
+pytest==9.1.1
+torch==2.15.0

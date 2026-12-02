@@ -1,0 +1,49 @@
+failure_id,detected,first_alarm,lead_time_min,delay_min,onset_before_window,alarm_coverage,model,split
+2,False,,,,False,0.0,isolation_forest|static,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.025350233488992662,isolation_forest|static,stream
+4,True,2020-07-15 17:33:00,0.0,183.0,False,0.12020460358056266,isolation_forest|static,stream
+4,True,2020-07-15 17:33:00,0.0,183.0,False,0.12020460358056266,isolation_forest|static,test
+2,False,,,,False,0.0,isolation_forest|drift_monitor,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.025350233488992662,isolation_forest|drift_monitor,stream
+4,True,2020-07-15 17:33:00,0.0,183.0,False,0.12020460358056266,isolation_forest|drift_monitor,stream
+4,True,2020-07-15 17:33:00,0.0,183.0,False,0.12020460358056266,isolation_forest|drift_monitor,test
+2,False,,,,False,0.0,isolation_forest|drift_recalibrate,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.01801200800533689,isolation_forest|drift_recalibrate,stream
+4,False,,,,False,0.0,isolation_forest|drift_recalibrate,stream
+4,False,,,,False,0.0,isolation_forest|drift_recalibrate,test
+2,False,,,,False,0.0,isolation_forest|drift_retrain,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.015010006671114077,isolation_forest|drift_retrain,stream
+4,True,2020-07-15 17:29:00,0.0,179.0,False,0.22762148337595908,isolation_forest|drift_retrain,stream
+4,True,2020-07-15 17:29:00,0.0,179.0,False,0.22762148337595908,isolation_forest|drift_retrain,test
+2,False,,,,False,0.0,isolation_forest|periodic_retrain,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.016344229486324215,isolation_forest|periodic_retrain,stream
+4,True,2020-07-15 18:21:00,0.0,231.0,False,0.09974424552429667,isolation_forest|periodic_retrain,stream
+4,True,2020-07-15 18:21:00,0.0,231.0,False,0.09974424552429667,isolation_forest|periodic_retrain,test
+2,False,,,,False,0.0,autoencoder|static,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.039693128752501666,autoencoder|static,stream
+4,True,2020-07-15 13:31:00,59.0,0.0,False,0.4680306905370844,autoencoder|static,stream
+4,True,2020-07-15 13:31:00,59.0,0.0,False,0.4680306905370844,autoencoder|static,test
+2,False,,,,False,0.0,autoencoder|drift_monitor,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.039693128752501666,autoencoder|drift_monitor,stream
+4,True,2020-07-15 13:31:00,59.0,0.0,False,0.4680306905370844,autoencoder|drift_monitor,stream
+4,True,2020-07-15 13:31:00,59.0,0.0,False,0.4680306905370844,autoencoder|drift_monitor,test
+2,False,,,,False,0.0,autoencoder|drift_recalibrate,stream
+3,True,2020-06-06 19:46:00,0.0,2026.0,False,0.024683122081387593,autoencoder|drift_recalibrate,stream
+4,True,2020-07-15 14:43:00,0.0,13.0,False,0.2864450127877238,autoencoder|drift_recalibrate,stream
+4,True,2020-07-15 14:43:00,0.0,13.0,False,0.2864450127877238,autoencoder|drift_recalibrate,test
+2,False,,,,False,0.0,autoencoder|drift_retrain,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.023015343562374918,autoencoder|drift_retrain,stream
+4,True,2020-07-15 14:48:00,0.0,18.0,False,0.4373401534526854,autoencoder|drift_retrain,stream
+4,True,2020-07-15 14:48:00,0.0,18.0,False,0.4373401534526854,autoencoder|drift_retrain,test
+2,False,,,,False,0.0,autoencoder|periodic_retrain,stream
+3,True,2020-06-06 19:42:00,0.0,2022.0,False,0.029686457638425617,autoencoder|periodic_retrain,stream
+4,True,2020-07-15 15:33:00,0.0,63.0,False,0.3248081841432225,autoencoder|periodic_retrain,stream
+4,True,2020-07-15 15:33:00,0.0,63.0,False,0.3248081841432225,autoencoder|periodic_retrain,test
+2,True,2020-05-30 00:20:00,0.0,50.0,False,0.6653620352250489,random_forest|rf_static,stream
+3,False,,,,False,0.0,random_forest|rf_static,stream
+4,False,,,,False,0.0,random_forest|rf_static,stream
+4,False,,,,False,0.0,random_forest|rf_static,test
+2,True,2020-05-30 00:40:00,0.0,70.0,False,0.6262230919765166,random_forest|rf_adaptive,stream
+3,False,,,,False,0.0,random_forest|rf_adaptive,stream
+4,False,,,,False,0.0,random_forest|rf_adaptive,stream
+4,False,,,,False,0.0,random_forest|rf_adaptive,test

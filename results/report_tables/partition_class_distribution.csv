@@ -1,0 +1,4 @@
+split,minutes,prefailure_minutes,failure_minutes,combined_positive_minutes
+test,93412,120,271,391
+train,123479,120,1440,1560
+val,37334,240,3269,3509

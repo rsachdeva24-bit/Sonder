@@ -1,0 +1,3 @@
+model,split,precision,recall,f1,false_alarm_rate,tp,fp,fn,tn,n,positives,accuracy,specificity,false_negative_rate,events_total,events_early_warned,events_failure_detected,events_combined_detected,early_warning_recall,failure_detection_recall,combined_event_recall,events_detected,event_recall,mean_lead_time_min,mean_delay_min,alarm_episodes,false_alarm_episodes,false_alarm_episodes_per_day,target
+always_normal,val,0.0,0.0,0.0,0.0,0,0,3509,33825,37334,3509,0.9060106069534473,1.0,1.0,2,0,0,0,0.0,0.0,0.0,0,0.0,,,0,0,0.0,combined y_warn
+always_normal,test,0.0,0.0,0.0,0.0,0,0,391,93021,93412,391,0.9958142422815056,1.0,1.0,1,0,0,0,0.0,0.0,0.0,0,0.0,,,0,0,0.0,combined y_warn

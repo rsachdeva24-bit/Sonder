@@ -1,0 +1,12 @@
+{
+  "random_forest": {
+    "threshold": 0.05834498959361646,
+    "calibrated": true,
+    "fit_seconds": 13.893451311000035
+  },
+  "logistic_regression": {
+    "threshold": 0.11840718920390968,
+    "calibrated": true,
+    "fit_seconds": 1.2671891809998215
+  }
+}

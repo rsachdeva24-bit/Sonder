@@ -1,0 +1,738 @@
+[
+  {
+    "timestamp": "2020-05-19T01:06:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-19T14:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-20T00:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-20T04:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-20T13:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-20T15:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-20T22:55:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-21T05:55:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-21T05:55:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-21T05:55:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-21T05:55:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-21T05:55:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-21T06:00:00",
+    "type": "adapt_skipped",
+    "reason": "drift on 5 signals (cooldown)",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-22T07:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-22T11:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-25T01:14:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-27T01:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-27T10:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-27T11:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-28T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-28T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-28T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-28T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-05-28T01:00:00",
+    "type": "recalibrate",
+    "reason": "drift on 4 signals",
+    "seconds": 0.1324802900001032,
+    "threshold": 0.6873723238463566,
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-04T09:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T00:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T07:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T09:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T21:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-06T22:00:00",
+    "type": "recalibrate",
+    "reason": "drift on 6 signals",
+    "seconds": 0.16254388099991957,
+    "threshold": 0.6780678578076906,
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-09T17:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-09T17:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-09T18:00:00",
+    "type": "adapt_skipped",
+    "reason": "drift on 2 signals (cooldown)",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T08:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T12:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T13:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T13:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T13:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T13:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T13:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "DV_pressure",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T13:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-10T14:00:00",
+    "type": "adapt_skipped",
+    "reason": "drift on 6 signals (cooldown)",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-11T12:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-12T03:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-18T23:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-21T19:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-22T20:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-23T02:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-23T04:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-23T04:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-23T04:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-23T04:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-23T05:00:00",
+    "type": "recalibrate",
+    "reason": "drift on 3 signals",
+    "seconds": 0.1541748940001071,
+    "threshold": 0.6325636177133711,
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-25T20:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-25T20:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-25T20:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-25T20:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-25T21:00:00",
+    "type": "adapt_skipped",
+    "reason": "drift on 3 signals (cooldown)",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-26T03:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-26T23:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-06-27T04:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-01T08:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "Reservoirs",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-06T22:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-08T22:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-09T08:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-09T08:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-09T09:00:00",
+    "type": "recalibrate",
+    "reason": "drift on 2 signals",
+    "seconds": 0.15873829899987868,
+    "threshold": 0.6741320458904198,
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-15T17:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-16T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "TP2",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-16T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-16T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-16T00:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-16T01:00:00",
+    "type": "adapt_skipped",
+    "reason": "drift on 4 signals (cooldown)",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-20T04:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-21T10:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Oil_temperature",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-21T10:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-21T11:00:00",
+    "type": "recalibrate",
+    "reason": "drift on 2 signals",
+    "seconds": 0.14029216599988104,
+    "threshold": 0.6924143768797203,
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-07-26T18:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-08T17:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-10T11:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-16T18:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-17T20:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-23T18:51:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-26T01:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "Motor_current",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-27T09:00:00",
+    "type": "drift",
+    "detector": "ADWIN",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  },
+  {
+    "timestamp": "2020-08-28T06:00:00",
+    "type": "drift",
+    "detector": "PageHinkley",
+    "signal": "model_score",
+    "base_model": "isolation_forest",
+    "strategy": "drift_recalibrate"
+  }
+]

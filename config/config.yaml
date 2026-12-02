@@ -1,0 +1,80 @@
+# Sonder configuration (legacy file paths remain for compatibility).
+# All hyperparameters below were fixed BEFORE looking at evaluation results.
+# None of them were tuned on test-period labels.
+
+seed: 42
+
+paths:
+  raw_csv: data/raw/MetroPT3(AirCompressor).csv
+  processed: data/processed
+  models: models
+  results: results
+  figures: results/figures
+  logs: results/logs
+
+dataset:
+  name: MetroPT-3
+  source_url: https://archive.ics.uci.edu/dataset/791/metropt+3
+  doi: 10.24432/C5VW3R
+  timestamp_col: timestamp
+  analog_sensors: [TP2, TP3, H1, DV_pressure, Reservoirs, Oil_temperature, Motor_current]
+  digital_sensors: [COMP, DV_eletric, Towers, MPG, LPS, Pressure_switch, Oil_level, Caudal_impulses]
+
+# Failure reports published on the UCI dataset page (the CSV itself is unlabeled).
+# Times are local to the data's timestamp column.
+failures:
+  - {id: 1, start: "2020-04-18 00:00", end: "2020-04-18 23:59", type: "Air leak", severity: "High stress"}
+  - {id: 2, start: "2020-05-29 23:30", end: "2020-05-30 06:00", type: "Air leak", severity: "High stress"}
+  - {id: 3, start: "2020-06-05 10:00", end: "2020-06-07 14:30", type: "Air leak", severity: "High stress"}
+  - {id: 4, start: "2020-07-15 14:30", end: "2020-07-15 19:00", type: "Air leak", severity: "High stress"}
+
+preprocessing:
+  resample: "1min"          # 1-min aggregation of the ~10 s raw signal
+  max_ffill_minutes: 5      # short gaps are forward-filled; longer gaps stay missing and are dropped
+  min_samples_per_bin: 1
+
+features:
+  rolling_windows: [10, 60] # minutes, trailing (causal) windows only
+  rolling_stats: [mean, std, min, max]
+  diff_sensors: [TP2, Reservoirs, Oil_temperature, Motor_current]
+
+labels:
+  warning_horizon_hours: 2  # target = 1 from (failure start - horizon) to failure end
+  # Hours after a failure ends before its maintenance report is assumed known to the
+  # adaptive learner (label delay). Prevents the stream simulation from using labels early.
+  label_delay_hours: 24
+
+split:                      # chronological, no shuffling
+  train_end: "2020-05-15"
+  val_end: "2020-06-15"     # test = val_end -> end of data
+
+anomaly:
+  threshold_quantile: 0.995 # alarm threshold = quantile of scores on normal TRAIN data
+  persistence_minutes: 15   # alarm when >= persistence_fraction of last N minutes exceed threshold
+  persistence_fraction: 0.6
+  isolation_forest: {n_estimators: 200, max_samples: 4096, contamination: auto}
+  autoencoder: {hidden: [32, 8], epochs: 15, batch_size: 512, lr: 0.001, max_train_rows: 120000}
+  lstm: {seq_len: 30, stride: 5, hidden: 32, epochs: 6, batch_size: 256, lr: 0.001, max_train_seqs: 20000}
+
+supervised:
+  random_forest: {n_estimators: 200, max_depth: 12, min_samples_leaf: 20, class_weight: balanced_subsample}
+  logistic_regression: {C: 0.1, class_weight: balanced, max_iter: 2000}
+  max_train_rows: 150000
+
+drift:
+  # Detectors watch hourly aggregates (less noise, fewer spurious alarms than per-minute)
+  monitor_sensors: [TP2, Reservoirs, Oil_temperature, Motor_current, DV_pressure]
+  adwin: {delta: 0.002}
+  page_hinkley: {min_instances: 48, delta: 0.005, threshold: 50, alpha: 0.9999}
+  ks_reference_days: 14
+  ks_window_days: 7
+
+adaptive:
+  primary_model: isolation_forest     # model used for the static-vs-adaptive comparison
+  also_compare: [autoencoder]
+  retrain_window_days: 30             # retrain on the most recent N days of presumed-normal data
+  cooldown_days: 7                    # minimum gap between retrains (avoids retraining on every blip)
+  min_detectors_agree: 2              # sensors on which drift must be seen (either detector) to trigger
+  recalibration_window_days: 14
+  periodic_every_days: 14             # control strategy: blind periodic retraining
+  exclude_alarmed_minutes: true       # do not learn from minutes the current model flags

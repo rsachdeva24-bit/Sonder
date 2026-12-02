@@ -1,0 +1,6138 @@
+[
+  {
+    "timestamp": "2020-06-08 11:57:00",
+    "anomaly_score": 0.7366465396798283,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.1190841346310336,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 9.518956184387207
+      },
+      {
+        "feature": "Reservoirs_mean_60m",
+        "value": -8.637772560119629
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -8.637304306030273
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": -8.601394653320312
+      },
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -8.55948543548584
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.5432639888863409
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.5294225580180456
+      },
+      {
+        "feature": "Reservoirs_mean_60m",
+        "value": 0.5230003068691381
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 0.5223879197456285
+      },
+      {
+        "feature": "LPS",
+        "value": 0.4923962349651397
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4261094434225527
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.5016147494316101
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 0.13617166876792908
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.08979480713605881
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.030858110636472702
+      },
+      {
+        "feature": "Reservoirs_diff",
+        "value": 0.02388114668428898
+      },
+      {
+        "feature": "TP3",
+        "value": 0.023634741082787514
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.09471492133144253
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.07300113232473102
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.0521687182627478
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": -0.03366294080659305
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03004897191738201
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.0225246138448188
+      }
+    ],
+    "failure_probability": 0.05525813259952459,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-08 11:48:00",
+    "episode_end": "2020-06-08 12:58:00",
+    "episode_minutes": 71,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-07-17 04:37:00",
+    "anomaly_score": 0.7203854202061462,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0943808884551314,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.591133733071877
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5104849574419279
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.49247719856744265
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4296372349502545
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.42802209607629377
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4257287760897597
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6481302380561829
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.06199390068650246
+      },
+      {
+        "feature": "TP3",
+        "value": 0.05602042004466057
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.05344100669026375
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.02422971837222576
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.02265748754143715
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10769605114562338
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02278812423470126
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-17 04:36:00",
+    "episode_end": "2020-07-17 05:41:00",
+    "episode_minutes": 66,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-06-06 19:43:00",
+    "anomaly_score": 0.7249854449586417,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.1013690631659843,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5783204184089829
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4731865851972425
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4697032661706075
+      },
+      {
+        "feature": "Towers_duty_60m",
+        "value": 0.42254111916008186
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.42206585893115944
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4151138664761619
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6693467497825623
+      },
+      {
+        "feature": "TP3",
+        "value": 0.0682087242603302
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.06543336808681488
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.026474300771951675
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.02056143246591091
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.01918533258140087
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910458096987675
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05502149596668786
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.031511249767671
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02278812423470126
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-06 19:42:00",
+    "episode_end": "2020-06-06 20:32:00",
+    "episode_minutes": 51,
+    "overlaps_failure_id": 3,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-07-08 18:11:00",
+    "anomaly_score": 0.7195599039381297,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0931267969625975,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 17.725481033325195
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 14.542860984802246
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 14.520753860473633
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -10.900524139404297
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -10.888463973999023
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.6852288553946101
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.6426746231266625
+      },
+      {
+        "feature": "LPS",
+        "value": 0.6333405243499526
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.6133393596624905
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.5804252401726432
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": 0.5644021516162834
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.39114177227020264
+      },
+      {
+        "feature": "Oil_temperature_min_10m",
+        "value": 0.07514085620641708
+      },
+      {
+        "feature": "Oil_temperature_mean_10m",
+        "value": 0.05887509137392044
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.048593200743198395
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 0.0480533204972744
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.04501544311642647
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -0.05783140513573712
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": -0.0539417712361932
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.04248056890607252
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.038633067650904206
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.033616634908344295
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": -0.029091632455491463
+      }
+    ],
+    "failure_probability": 0.05070360532540666,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-08 18:02:00",
+    "episode_end": "2020-07-08 19:04:00",
+    "episode_minutes": 50,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-15 18:53:00",
+    "anomaly_score": 0.680525279666919,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0338269477538011,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 45.454322814941406
+      },
+      {
+        "feature": "TP2_diff",
+        "value": -5.059383392333984
+      },
+      {
+        "feature": "Reservoirs_std_10m",
+        "value": 5.052823066711426
+      },
+      {
+        "feature": "TP3_std_10m",
+        "value": 5.040668487548828
+      },
+      {
+        "feature": "DV_eletric_duty_60m",
+        "value": 4.769829273223877
+      },
+      {
+        "feature": "COMP_duty_60m",
+        "value": -4.40940523147583
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.9947615295686209
+      },
+      {
+        "feature": "COMP_duty_60m",
+        "value": 0.660458959828446
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": 0.6523688258209713
+      },
+      {
+        "feature": "MPG_duty_60m",
+        "value": 0.5581201373339667
+      },
+      {
+        "feature": "TP2_mean_60m",
+        "value": 0.5565449277228902
+      },
+      {
+        "feature": "Reservoirs_mean_60m",
+        "value": 0.5564523209989863
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.6238204836845398
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.07238900661468506
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.07238395512104034
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": 0.030362162739038467
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.029496202245354652
+      },
+      {
+        "feature": "Oil_temperature_min_60m",
+        "value": 0.01765437237918377
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -0.04150978495772269
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": -0.0384195295023739
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.028799073933910502
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.023521200518313665
+      },
+      {
+        "feature": "Oil_temperature_max_60m",
+        "value": -0.02144821150963097
+      },
+      {
+        "feature": "Oil_temperature_mean_60m",
+        "value": -0.02061245460521932
+      }
+    ],
+    "failure_probability": 0.052007267656587766,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-15 18:18:00",
+    "episode_end": "2020-07-15 18:58:00",
+    "episode_minutes": 41,
+    "overlaps_failure_id": 4,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-06-08 13:41:00",
+    "anomaly_score": 0.7488390310115004,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.137606482698848,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.6595192430902498
+      },
+      {
+        "feature": "LPS",
+        "value": 0.6306310970914064
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.5254256293000625
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.46742675851717624
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.45982576425021116
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": 0.4559288458055641
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.2670597732067108
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.1123298704624176
+      },
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 0.08902470767498016
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.05860606208443642
+      },
+      {
+        "feature": "TP3",
+        "value": 0.057349495589733124
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.03990709036588669
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10005052968543411
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08041916212484834
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.04352530898532036
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.02719307231738179
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.02657334871953955
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": -0.02443085810559268
+      }
+    ],
+    "failure_probability": 0.055286646309978565,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-08 13:40:00",
+    "episode_end": "2020-06-08 14:05:00",
+    "episode_minutes": 26,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-07 03:06:00",
+    "anomaly_score": 0.7257815162425294,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.1025784230093376,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5652106605252086
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4693478270493546
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4553336655088668
+      },
+      {
+        "feature": "Towers_duty_60m",
+        "value": 0.42149641984012487
+      },
+      {
+        "feature": "Reservoirs_mean_60m",
+        "value": 0.41664215501932156
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4144062438283632
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6820971369743347
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.07407510280609131
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.059599097818136215
+      },
+      {
+        "feature": "Towers",
+        "value": 0.0283389650285244
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.019511820748448372
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.018205413594841957
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10905381851077729
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05502149596668786
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.031511249767671
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02258891257052749
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-07 03:05:00",
+    "episode_end": "2020-06-07 03:29:00",
+    "episode_minutes": 25,
+    "overlaps_failure_id": 3,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-07-07 11:07:00",
+    "anomaly_score": 0.7173874480414897,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0898264883394522,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5789841175610649
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5042368142359045
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4667140420539174
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4344000295112572
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4306778056073589
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.41136563456937625
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7493394017219543
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.026027336716651917
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.024208635091781616
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.017903370782732964
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": 0.016853339970111847
+      },
+      {
+        "feature": "TP3",
+        "value": 0.0161223653703928
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912429888079132
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-07 11:06:00",
+    "episode_end": "2020-07-07 11:34:00",
+    "episode_minutes": 24,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-08-05 08:24:00",
+    "anomaly_score": 0.7249854449586417,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.1013690631659843,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5791489716737125
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5053089757005672
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47929799248279403
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43678318713754855
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43567513796322915
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4309528669959598
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.5067103505134583
+      },
+      {
+        "feature": "TP3",
+        "value": 0.16229085624217987
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.1594049632549286
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.025803295895457268
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.01622297242283821
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.015056709758937359
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10784718216866603
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08726940244099134
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648740145556689
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022533680150824985
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-05 08:23:00",
+    "episode_end": "2020-08-05 08:42:00",
+    "episode_minutes": 20,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-08-03 09:02:00",
+    "anomaly_score": 0.7249854449586417,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.1013690631659843,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5836892565223172
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.505516403014336
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47860751704329385
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4366154696374676
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43645882580535494
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.43159598582371816
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.5052784085273743
+      },
+      {
+        "feature": "TP3",
+        "value": 0.16398756206035614
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.1610284149646759
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.028336016461253166
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.015994958579540253
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.014838132075965405
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10872945022550855
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08726940244099134
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022787929095799332
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-03 09:01:00",
+    "episode_end": "2020-08-03 09:20:00",
+    "episode_minutes": 20,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-19 02:37:00",
+    "anomaly_score": 0.6970580795169925,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0589429199557328,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 30.774349212646484
+      },
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs",
+        "value": -6.820248126983643
+      },
+      {
+        "feature": "TP3",
+        "value": -6.809619426727295
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -6.659334182739258
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -6.656353950500488
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.7724605441903927
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.7481807758857459
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": 0.6679492599195047
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.6247556885391591
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5919176234161433
+      },
+      {
+        "feature": "DV_eletric_duty_60m",
+        "value": 0.5630728040842928
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.44197848439216614
+      },
+      {
+        "feature": "LPS",
+        "value": 0.2358393520116806
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": 0.03871084004640579
+      },
+      {
+        "feature": "Motor_current_mean_60m",
+        "value": 0.022592157125473022
+      },
+      {
+        "feature": "TP2_std_60m",
+        "value": 0.020528757944703102
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.017152106389403343
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -0.0627925602233937
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": -0.055106104341427
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.046923019574780275
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.04304519149345915
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.03731090016751339
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": -0.030962450882964693
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-19 02:26:00",
+    "episode_end": "2020-05-19 02:45:00",
+    "episode_minutes": 20,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-18 04:58:00",
+    "anomaly_score": 0.7247933418018238,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.1010772276880072,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5856391814343218
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5047105124674077
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47543708309776134
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4357633835586188
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4342412438316776
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4218896170270826
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.5742779970169067
+      },
+      {
+        "feature": "TP3",
+        "value": 0.11617159843444824
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.113120436668396
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.05538472905755043
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.016304321587085724
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.015034686774015427
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10785008751816068
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08726940244099134
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648740145556689
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022328154339962922
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-18 04:57:00",
+    "episode_end": "2020-06-18 05:15:00",
+    "episode_minutes": 19,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-06-28 23:08:00",
+    "anomaly_score": 0.7227610875632612,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0979899078495126,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.583431332098539
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4988790699579718
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4637603436366091
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.44493631749064666
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4253173402395565
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4220125327971477
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.5925547480583191
+      },
+      {
+        "feature": "TP3",
+        "value": 0.11452522873878479
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.11140523850917816
+      },
+      {
+        "feature": "Towers",
+        "value": 0.025310024619102478
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.0188452061265707
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.01748501881957054
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-28 23:07:00",
+    "episode_end": "2020-06-28 23:25:00",
+    "episode_minutes": 19,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-06 15:27:00",
+    "anomaly_score": 0.721493091663767,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0960636188934578,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5882252918973453
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5025894271329735
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47027424555235525
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.429259352861636
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4201229831794988
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4167438928030301
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6462433338165283
+      },
+      {
+        "feature": "TP3",
+        "value": 0.08301141858100891
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.07995376735925674
+      },
+      {
+        "feature": "Towers",
+        "value": 0.027932478114962578
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.02130240574479103
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.019795803353190422
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-06 15:26:00",
+    "episode_end": "2020-07-06 15:43:00",
+    "episode_minutes": 18,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-11 05:33:00",
+    "anomaly_score": 0.7227610875632612,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0979899078495126,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5845991622703359
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4971653122726042
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.45184501288865775
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43644732606796055
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4245421491475752
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4191058435090944
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6706437468528748
+      },
+      {
+        "feature": "TP3",
+        "value": 0.07424810528755188
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.07139061391353607
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.020916130393743515
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.01936808042228222
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.014124772511422634
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-11 05:32:00",
+    "episode_end": "2020-07-11 05:49:00",
+    "episode_minutes": 18,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-08-17 01:35:00",
+    "anomaly_score": 0.7209853465612934,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0952922727213008,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.6014044826871552
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5106767114481481
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4690324032088877
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43524191159891745
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4277239607282788
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.42658350469026873
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.5763123035430908
+      },
+      {
+        "feature": "TP3",
+        "value": 0.12157835811376572
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.11837673932313919
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.027097349986433983
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.01682719588279724
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.015552929602563381
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.1087323555750032
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08726939104084887
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02258240328493727
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-17 01:35:00",
+    "episode_end": "2020-08-17 01:52:00",
+    "episode_minutes": 18,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-17 23:11:00",
+    "anomaly_score": 0.721493091663767,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0960636188934578,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5878824387531345
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5116039503582201
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4772267428722689
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43777228567026016
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4319956545853356
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.42128498633888783
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6260166764259338
+      },
+      {
+        "feature": "TP3",
+        "value": 0.08791408687829971
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.08494995534420013
+      },
+      {
+        "feature": "Towers",
+        "value": 0.0285435002297163
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.020080259069800377
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.018614662811160088
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10909196308710357
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08711689262898246
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05649102961253431
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.031327175095344995
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022785300983810007
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-17 23:10:00",
+    "episode_end": "2020-05-17 23:26:00",
+    "episode_minutes": 17,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-08-15 00:25:00",
+    "anomaly_score": 0.7197532287679076,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0934204883575624,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5834113989337435
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5004730716212623
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.46496074663883624
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43732342901208443
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4283867527672373
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41896838155712657
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6831839680671692
+      },
+      {
+        "feature": "TP3",
+        "value": 0.07235505431890488
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.06952591240406036
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.021356407552957535
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.01977371610701084
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.014444192871451378
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910458096987675
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728025647211061
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02278812423470126
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-15 00:24:00",
+    "episode_end": "2020-08-15 00:40:00",
+    "episode_minutes": 17,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-27 03:37:00",
+    "anomaly_score": 0.7219683292275304,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.096785580905279,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5883596686245809
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.498736488481495
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4557629819821919
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4368996996062436
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4287717818237257
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4207438277083341
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6490252017974854
+      },
+      {
+        "feature": "TP3",
+        "value": 0.08455824106931686
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.08148262649774551
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.020045673474669456
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.019024452194571495
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.018557431176304817
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-27 03:36:00",
+    "episode_end": "2020-07-27 03:52:00",
+    "episode_minutes": 17,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-24 01:01:00",
+    "anomaly_score": 0.723237160338462,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.098713138681342,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5824450579913001
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.49773854371236553
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4517611555972781
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43989592954535794
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.42692594640533715
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4188310513536397
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.685811460018158
+      },
+      {
+        "feature": "TP3",
+        "value": 0.06600754708051682
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.0633092001080513
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.021005170419812202
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.019430873915553093
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.014452480711042881
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-24 01:00:00",
+    "episode_end": "2020-07-24 01:16:00",
+    "episode_minutes": 17,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-31 05:58:00",
+    "anomaly_score": 0.7202273203079412,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0941407093756983,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5858300073592609
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5016266845673715
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4575654196863349
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4262791133559211
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41920128482484337
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4155182484816752
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6365836262702942
+      },
+      {
+        "feature": "TP3",
+        "value": 0.08673680573701859
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.08361583948135376
+      },
+      {
+        "feature": "Towers",
+        "value": 0.027384910732507706
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.019423963502049446
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.017974499613046646
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728025647211061
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-31 05:57:00",
+    "episode_end": "2020-07-31 06:13:00",
+    "episode_minutes": 17,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-14 02:49:00",
+    "anomaly_score": 0.6940049637961934,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0543047479420231,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 27.376205444335938
+      },
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs",
+        "value": -6.528972625732422
+      },
+      {
+        "feature": "TP3",
+        "value": -6.520839214324951
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -6.144807815551758
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -6.14190673828125
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.8123294118412672
+      },
+      {
+        "feature": "LPS",
+        "value": 0.7934770307570517
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": 0.6774842410231646
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.5877321811255527
+      },
+      {
+        "feature": "Towers",
+        "value": 0.5660438960698392
+      },
+      {
+        "feature": "DV_eletric_duty_60m",
+        "value": 0.5515349053977214
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.3247894048690796
+      },
+      {
+        "feature": "LPS",
+        "value": 0.2699728310108185
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.04269896075129509
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.04016561061143875
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.03953910619020462
+      },
+      {
+        "feature": "Motor_current_mean_60m",
+        "value": 0.026464181020855904
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -0.05678487778035965
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": -0.055244721025003635
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.049709437651855135
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.040021111284019556
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.037451769970200034
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": -0.03129979223341082
+      }
+    ],
+    "failure_probability": 0.05070934497247355,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-14 02:45:00",
+    "episode_end": "2020-07-14 03:00:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-08-12 00:34:00",
+    "anomaly_score": 0.7195625120185747,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0931307590547144,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5866619942740646
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5018739683149878
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47070766329786234
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43167737062156686
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.42056553812279907
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41869618242054296
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.704955518245697
+      },
+      {
+        "feature": "TP3",
+        "value": 0.057873111218214035
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.055218931287527084
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.021824223920702934
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.020205887034535408
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.014533769339323044
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910748631937141
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022582598423839195
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-12 00:33:00",
+    "episode_end": "2020-08-12 00:48:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-06-17 21:16:00",
+    "anomaly_score": 0.7203854202061462,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0943808884551314,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5780143615001142
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.502385757016952
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4701465905910207
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43651486214354973
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4359915531263685
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.42009567092083916
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6773589253425598
+      },
+      {
+        "feature": "TP3",
+        "value": 0.06481371819972992
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.0621369406580925
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.021996887400746346
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.020396288484334946
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.015082048252224922
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10910458096987675
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02278812423470126
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-17 21:15:00",
+    "episode_end": "2020-06-17 21:30:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-21 05:56:00",
+    "anomaly_score": 0.719911224596436,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0936605093384806,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5876537115316445
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5014223328306503
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.46305641969563244
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4356536411193138
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.42717505093457137
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.41390983513052654
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7109701037406921
+      },
+      {
+        "feature": "TP3",
+        "value": 0.04807504639029503
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.04556912183761597
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.03848283365368843
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.020669473335146904
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.019059907644987106
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.1078689730056399
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08726940244099134
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648740145556689
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02253999429751328
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-21 05:55:00",
+    "episode_end": "2020-05-21 06:10:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-02 19:53:00",
+    "anomaly_score": 0.6885961718613973,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0460879262837264,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 24.92954444885254
+      },
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": -6.905058860778809
+      },
+      {
+        "feature": "Reservoirs",
+        "value": -5.532878398895264
+      },
+      {
+        "feature": "TP3",
+        "value": -5.525850772857666
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": -5.524877071380615
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.807071800041749
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.7967898479866369
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": 0.6799580877229036
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.6322517871100612
+      },
+      {
+        "feature": "DV_eletric_duty_60m",
+        "value": 0.5429318670909976
+      },
+      {
+        "feature": "Towers",
+        "value": 0.5150647138736613
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.27746036648750305
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.25408077239990234
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.06980933994054794
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.038542501628398895
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.03838768228888512
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": 0.03651091456413269
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -0.06167606069278002
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": -0.05554499866782764
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.049774572551986834
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.04367629607209956
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.037472187466533094
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": -0.03168281643414516
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-06-02 19:44:00",
+    "episode_end": "2020-06-02 19:59:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-05-26 06:02:00",
+    "anomaly_score": 0.721493091663767,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0960636188934578,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5794183057432131
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.510311606173828
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47309748236730703
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.43775092489876244
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43201993463851784
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4220103517651598
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.6770253777503967
+      },
+      {
+        "feature": "TP3",
+        "value": 0.05158919468522072
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.04909764230251312
+      },
+      {
+        "feature": "Towers",
+        "value": 0.0341399721801281
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.021540259942412376
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.019945014268159866
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10909196308710357
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08711689262898246
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05649102961253431
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.031327175095344995
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022785300983810007
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-26 06:01:00",
+    "episode_end": "2020-05-26 06:16:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-05-25 23:50:00",
+    "anomaly_score": 0.7192467080802962,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0926510022677822,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5871950438927491
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4964576568504878
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4613586065862522
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43710534067411166
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.42935531116384035
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4112340505390755
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7259783744812012
+      },
+      {
+        "feature": "TP3",
+        "value": 0.047274306416511536
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.04497458040714264
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.023041000589728355
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.02135806903243065
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.01547210942953825
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912927715634528
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02258891257052749
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-25 23:49:00",
+    "episode_end": "2020-05-26 00:04:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-08-16 02:52:00",
+    "anomaly_score": 0.7183328257583198,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0912626685794329,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5871168847794731
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5019389171359372
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47212913079839347
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4383793746711496
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.42938494856994897
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4188785487176478
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7309590578079224
+      },
+      {
+        "feature": "TP3",
+        "value": 0.046677108854055405
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.04413183778524399
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.02360139600932598
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.021884342655539513
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.0159752294421196
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912637180685063
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-16 02:51:00",
+    "episode_end": "2020-08-16 03:06:00",
+    "episode_minutes": 16,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-23 00:06:00",
+    "anomaly_score": 0.7197532287679076,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0934204883575624,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5805136428941453
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5022370590715256
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4698521268858505
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4359573231700132
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43567965367762795
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41900560455567865
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.701943576335907
+      },
+      {
+        "feature": "TP3",
+        "value": 0.051379844546318054
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.04885038733482361
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.02236075885593891
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.020709410309791565
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.015154164284467697
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912429888079132
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-23 00:05:00",
+    "episode_end": "2020-05-23 00:44:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-05-25 01:15:00",
+    "anomaly_score": 0.7147156290277008,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0857675671229943,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5797479941775353
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5040590846086547
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4583115230771269
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4338125529934591
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4301596619313961
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41824286193027016
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.766566276550293
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.025401543825864792
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.023576756939291954
+      },
+      {
+        "feature": "TP3",
+        "value": 0.017199095338582993
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.017194462940096855
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": 0.01615295186638832
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912429888079132
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728025647211061
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-25 01:14:00",
+    "episode_end": "2020-05-25 01:28:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-05-19 05:59:00",
+    "anomaly_score": 0.7198784546187702,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0936107264913177,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5844234318274905
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.49820858384544114
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4354616438918839
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4353092337200405
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4255574464390936
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4129241820083927
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7308711409568787
+      },
+      {
+        "feature": "Towers",
+        "value": 0.03182454779744148
+      },
+      {
+        "feature": "TP3",
+        "value": 0.03010018914937973
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.02804584614932537
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.021555917337536812
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.0198963712900877
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912927715634528
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02258891257052749
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-19 05:58:00",
+    "episode_end": "2020-05-19 06:12:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-07-12 04:39:00",
+    "anomaly_score": 0.7197532287679076,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0934204883575624,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5826009193686241
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5076158370570337
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.476462777618734
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4354840786275382
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4263918238901289
+      },
+      {
+        "feature": "Towers_duty_60m",
+        "value": 0.41026993528501754
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7206102609634399
+      },
+      {
+        "feature": "Towers",
+        "value": 0.03266258165240288
+      },
+      {
+        "feature": "TP3",
+        "value": 0.027873804792761803
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.02598291076719761
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.0241345576941967
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.022402772679924965
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10911375392407745
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08712770000776922
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05649102961253431
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.031327175095344995
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022791810269400227
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-12 04:38:00",
+    "episode_end": "2020-07-12 04:52:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-09 23:20:00",
+    "anomaly_score": 0.7203854202061462,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0943808884551314,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5747491737184788
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.49675833637646194
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4616974176363069
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4362175210480223
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4274108937932991
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41168077733214115
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7542749643325806
+      },
+      {
+        "feature": "TP3",
+        "value": 0.02828301675617695
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.026399312540888786
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.024509701877832413
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.022726869210600853
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.01652643457055092
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912637180685063
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-09 23:19:00",
+    "episode_end": "2020-07-09 23:33:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-28 22:56:00",
+    "anomaly_score": 0.721493091663767,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0960636188934578,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5779692379989175
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5025065786722873
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4666890921343028
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4264301294945138
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4210753104743784
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4191175936514148
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7256022691726685
+      },
+      {
+        "feature": "TP3",
+        "value": 0.04243970662355423
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.04009520635008812
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.023948919028043747
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.02222994528710842
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.016407663002610207
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912720423028598
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.02258891257052749
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-28 22:55:00",
+    "episode_end": "2020-07-28 23:09:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-30 23:28:00",
+    "anomaly_score": 0.719911224596436,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0936605093384806,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5733730157001
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5000487617978774
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4687629820967945
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4300260805035159
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.42900301759851084
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.40946293063527145
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7412012815475464
+      },
+      {
+        "feature": "TP3",
+        "value": 0.02686231955885887
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.025020781904459
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.024470876902341843
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.022696752101182938
+      },
+      {
+        "feature": "Oil_temperature_diff",
+        "value": 0.020122839137911797
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912637180685063
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-30 23:27:00",
+    "episode_end": "2020-07-30 23:41:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-20 22:56:00",
+    "anomaly_score": 0.7172300060953765,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.089587308794677,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5756323993781622
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5017064449785602
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4492999115152629
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43514237707015563
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4291922291925119
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.40896664230497887
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7801522016525269
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.025608737021684647
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.023749683052301407
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.017167234793305397
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": 0.016128242015838623
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.014137817546725273
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912637180685063
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-05-20 22:55:00",
+    "episode_end": "2020-05-20 23:09:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-07-10 23:42:00",
+    "anomaly_score": 0.7192794492998851,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0927007414268182,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5817978709395802
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.5004926370362782
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4728111044677258
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.43169195049032333
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4244020451204903
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.41174075263735593
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.726348340511322
+      },
+      {
+        "feature": "TP3",
+        "value": 0.03891197592020035
+      },
+      {
+        "feature": "Reservoirs",
+        "value": 0.03680375963449478
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.0244644396007061
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.02272673510015011
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.0167909674346447
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912637180685063
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-10 23:41:00",
+    "episode_end": "2020-07-10 23:55:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-07-08 15:21:00",
+    "anomaly_score": 0.7136183626619704,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.08410064368657,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5822976962600591
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4997933311738256
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4425855996208654
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.426741864589308
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.4166844998216063
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.41545616863074575
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.792664110660553
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.024799596518278122
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.022964568808674812
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.016247522085905075
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": 0.015240577049553394
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.013825546018779278
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10787187835513455
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08726940244099134
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648740145556689
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022334468486651222
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-07-08 15:20:00",
+    "episode_end": "2020-07-08 15:34:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-08-23 18:52:00",
+    "anomaly_score": 0.7194373411272411,
+    "threshold": 0.6582584069272892,
+    "score_to_threshold": 1.0929406044132903,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS",
+        "value": 24.3885498046875
+      },
+      {
+        "feature": "Reservoirs_mean_10m",
+        "value": -14.966448783874512
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -14.959331512451172
+      },
+      {
+        "feature": "Reservoirs_max_10m",
+        "value": -13.913592338562012
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": -13.895380020141602
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -13.252496719360352
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "LPS",
+        "value": 0.5806124257098335
+      },
+      {
+        "feature": "TP3_max_10m",
+        "value": 0.4983950481530003
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.47399434961903575
+      },
+      {
+        "feature": "Oil_level_duty_60m",
+        "value": 0.4369240932138886
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.426436098269037
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.41665129754833485
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS",
+        "value": 0.7559389472007751
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": 0.0259009450674057
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.024091435596346855
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.0191861130297184
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": 0.017754284664988518
+      },
+      {
+        "feature": "TP3",
+        "value": 0.01768902689218521
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.10912637180685063
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.08728020981977812
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05648734775690363
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.03133669884693234
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.023126920909113988
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.022794438381389552
+      }
+    ],
+    "failure_probability": 0.04924859193621936,
+    "probability_is_calibrated": true,
+    "source_model": "isolation_forest",
+    "episode_start": "2020-08-23 18:51:00",
+    "episode_end": "2020-08-23 19:05:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-06-22 16:04:00",
+    "anomaly_score": 0.16302793596044218,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 2.794206273682824,
+    "largest_deviations_z": [
+      {
+        "feature": "Pressure_switch",
+        "value": -11.582148551940918
+      },
+      {
+        "feature": "TP2_min_10m",
+        "value": 5.277652263641357
+      },
+      {
+        "feature": "TP2_mean_60m",
+        "value": 5.063127517700195
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": -4.87069034576416
+      },
+      {
+        "feature": "H1_mean_60m",
+        "value": -4.445827484130859
+      },
+      {
+        "feature": "COMP_duty_60m",
+        "value": -4.43815803527832
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "Pressure_switch",
+        "value": 0.6711297714848192
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.4273890024696949
+      },
+      {
+        "feature": "TP2_mean_60m",
+        "value": 0.4082530456964071
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.4081045470747206
+      },
+      {
+        "feature": "MPG_duty_60m",
+        "value": 0.40464518955176465
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": 0.37083864256588694
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "Pressure_switch",
+        "value": 0.3698013722896576
+      },
+      {
+        "feature": "TP2_mean_60m",
+        "value": 0.05416933447122574
+      },
+      {
+        "feature": "Oil_temperature_min_60m",
+        "value": 0.03901545703411102
+      },
+      {
+        "feature": "Motor_current_mean_60m",
+        "value": 0.036062873899936676
+      },
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 0.02243712544441223
+      },
+      {
+        "feature": "Caudal_impulses_duty_60m",
+        "value": 0.02224482223391533
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "H1_min_60m",
+        "value": -0.06949849066662654
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": -0.06452201010152071
+      },
+      {
+        "feature": "DV_pressure",
+        "value": -0.04092459502905467
+      },
+      {
+        "feature": "DV_pressure_max_60m",
+        "value": -0.03818932370276296
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": 0.0309954488779198
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": 0.030348668183813963
+      }
+    ],
+    "failure_probability": 0.16302793596044218,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-22 16:01:00",
+    "episode_end": "2020-06-25 05:27:00",
+    "episode_minutes": 3687,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-26 10:49:00",
+    "anomaly_score": 0.48017050009491424,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 8.229849785549535,
+    "largest_deviations_z": [
+      {
+        "feature": "Motor_current_max_60m",
+        "value": -6.905058860778809
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": 6.698314666748047
+      },
+      {
+        "feature": "Pressure_switch",
+        "value": -5.7138471603393555
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": -5.525466442108154
+      },
+      {
+        "feature": "Motor_current_std_60m",
+        "value": -3.8267569541931152
+      },
+      {
+        "feature": "TP2_std_60m",
+        "value": -2.998371124267578
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "H1_min_60m",
+        "value": 0.898552316825382
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.6876202845869921
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": 0.5322061320204413
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.5217821186320973
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": 0.4664476969750218
+      },
+      {
+        "feature": "Pressure_switch",
+        "value": 0.45195124661439234
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "Oil_temperature",
+        "value": 0.12066290527582169
+      },
+      {
+        "feature": "Oil_temperature_min_10m",
+        "value": 0.10818139463663101
+      },
+      {
+        "feature": "Oil_temperature_mean_10m",
+        "value": 0.07539059221744537
+      },
+      {
+        "feature": "Oil_temperature_mean_60m",
+        "value": 0.05940011143684387
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.05560173839330673
+      },
+      {
+        "feature": "Oil_temperature_min_60m",
+        "value": 0.054373178631067276
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.06261504202143074
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.043779077303240814
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.038125553632466884
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": 0.03642286565522033
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.02489450229890415
+      },
+      {
+        "feature": "H1_std_10m",
+        "value": 0.021227978608593958
+      }
+    ],
+    "failure_probability": 0.48017050009491424,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-05-26 10:19:00",
+    "episode_end": "2020-05-28 03:28:00",
+    "episode_minutes": 2466,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-05 10:52:00",
+    "anomaly_score": 0.5160774855745816,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 8.845275132777566,
+    "largest_deviations_z": [
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 9.119478225708008
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 8.75246810913086
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 8.455873489379883
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 8.373517990112305
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 7.957019329071045
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 6.846249580383301
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.7064048577422157
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.5335064398162079
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.5275204099768179
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.5017893274757955
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.48603861698201817
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.46886370866049243
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.11184681206941605
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.10732057690620422
+      },
+      {
+        "feature": "Oil_temperature_min_10m",
+        "value": 0.08834978193044662
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.08016475290060043
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.05843324586749077
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.05751917511224747
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "H1_min_60m",
+        "value": -0.09004793285528603
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.051540908318838896
+      },
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": 0.04857268500839761
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.03956891752230188
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.03259257642432194
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": 0.03239537141778852
+      }
+    ],
+    "failure_probability": 0.5160774855745816,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-05 09:59:00",
+    "episode_end": "2020-06-06 16:00:00",
+    "episode_minutes": 1802,
+    "overlaps_failure_id": 3,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-05-19 23:37:00",
+    "anomaly_score": 0.09553214168462056,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 1.6373666762136632,
+    "largest_deviations_z": [
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 8.714951515197754
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 8.35710334777832
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 7.984268665313721
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 7.819005966186523
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 7.692305088043213
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 6.278547763824463
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.6951735099703489
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.5420535509976868
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.5155895930299335
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.476572533476407
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.45130027287199953
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.4196448185639949
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "Towers",
+        "value": 0.6110188364982605
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.05702060088515282
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.041567206382751465
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.03510039672255516
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.02717939019203186
+      },
+      {
+        "feature": "Oil_temperature_min_10m",
+        "value": 0.023010218515992165
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.11782820568295897
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.10207102579764284
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.05795697156104215
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.052296536929242333
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.04014163771703087
+      },
+      {
+        "feature": "TP3",
+        "value": -0.030357293549346052
+      }
+    ],
+    "failure_probability": 0.09553214168462056,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-05-19 23:31:00",
+    "episode_end": "2020-05-20 19:53:00",
+    "episode_minutes": 1223,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-12 09:10:00",
+    "anomaly_score": 0.5555619806805538,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 9.522016964098285,
+    "largest_deviations_z": [
+      {
+        "feature": "Motor_current_max_60m",
+        "value": -6.899176597595215
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": 6.79537296295166
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": -5.5290021896362305
+      },
+      {
+        "feature": "Motor_current_std_60m",
+        "value": -3.8267569541931152
+      },
+      {
+        "feature": "TP2_std_60m",
+        "value": -2.998371124267578
+      },
+      {
+        "feature": "H1_std_60m",
+        "value": -2.9420673847198486
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "H1_min_60m",
+        "value": 0.9856289539308489
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.7317115957465993
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": 0.6384607962457138
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.6231768202352393
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": 0.541977025249852
+      },
+      {
+        "feature": "TP3_std_10m",
+        "value": 0.3044534135028077
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "Pressure_switch",
+        "value": 0.5357387065887451
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.059710483998060226
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": 0.04206852614879608
+      },
+      {
+        "feature": "Oil_level",
+        "value": 0.04106226935982704
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 0.029925378039479256
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": 0.017448049038648605
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "H1_max_60m",
+        "value": -0.08019763146231842
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": -0.07347972311981175
+      },
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": 0.054830940611179255
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": 0.03546307433461836
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.03481005395124042
+      },
+      {
+        "feature": "H1_std_10m",
+        "value": 0.027843989421402628
+      }
+    ],
+    "failure_probability": 0.5555619806805538,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-12 03:01:00",
+    "episode_end": "2020-06-12 17:37:00",
+    "episode_minutes": 856,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-07 04:39:00",
+    "anomaly_score": 0.09342119835724187,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 1.6011863059353961,
+    "largest_deviations_z": [
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 7.831937313079834
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 7.489813804626465
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 7.4557952880859375
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 7.272287845611572
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 7.13188362121582
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 5.809060096740723
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.6719607942196006
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.4818143799245503
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.46975234585943876
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.4603046796662372
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.42670455661434187
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.4111476321439477
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.09036863595247269
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.07135482132434845
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.06909902393817902
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.05730970576405525
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.05451951175928116
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.05033772811293602
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.11615789484658987
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.10297286885635797
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.06710650144832465
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.05253838103019382
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -0.03845419614532949
+      },
+      {
+        "feature": "TP3",
+        "value": -0.028221650924983892
+      }
+    ],
+    "failure_probability": 0.09342119835724187,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-07 03:24:00",
+    "episode_end": "2020-06-07 14:24:00",
+    "episode_minutes": 661,
+    "overlaps_failure_id": 3,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-07-21 17:47:00",
+    "anomaly_score": 0.4469834819437809,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 7.661043134245164,
+    "largest_deviations_z": [
+      {
+        "feature": "H1_min_60m",
+        "value": 6.96940803527832
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": -6.908000469207764
+      },
+      {
+        "feature": "Pressure_switch",
+        "value": -5.7138471603393555
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": -5.525466442108154
+      },
+      {
+        "feature": "Motor_current_std_60m",
+        "value": -3.8267569541931152
+      },
+      {
+        "feature": "TP2_std_60m",
+        "value": -2.998371124267578
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "H1_min_60m",
+        "value": 0.9048644473692046
+      },
+      {
+        "feature": "Pressure_switch_duty_60m",
+        "value": 0.6015147149070201
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": 0.5400431220537515
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.5032480118804027
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": 0.4732360368818939
+      },
+      {
+        "feature": "Pressure_switch",
+        "value": 0.4386721668921983
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "Oil_temperature",
+        "value": 0.10693253576755524
+      },
+      {
+        "feature": "Oil_temperature_min_10m",
+        "value": 0.09156076610088348
+      },
+      {
+        "feature": "Oil_temperature_mean_10m",
+        "value": 0.06605272740125656
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.06194000318646431
+      },
+      {
+        "feature": "Oil_temperature_mean_60m",
+        "value": 0.046517420560121536
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.041563596576452255
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "H1_max_60m",
+        "value": -0.07545213187661322
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": -0.07465908060845883
+      },
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": 0.04892162920059631
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": 0.03689004488261074
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.03243235516322948
+      },
+      {
+        "feature": "H1_std_10m",
+        "value": 0.02712522300176993
+      }
+    ],
+    "failure_probability": 0.4469834819437809,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-07-21 14:50:00",
+    "episode_end": "2020-07-21 22:21:00",
+    "episode_minutes": 452,
+    "overlaps_failure_id": null,
+    "split": "test"
+  },
+  {
+    "timestamp": "2020-05-30 03:33:00",
+    "anomaly_score": 0.8799251728464431,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 15.08141794137394,
+    "largest_deviations_z": [
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 8.352689743041992
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 8.114653587341309
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 7.9757866859436035
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 7.8731770515441895
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 7.6316142082214355
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 6.255882740020752
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.7308520797585702
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.5264737061959933
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.518936621633665
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.4916192822192675
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.48831281027722007
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.4555441047777885
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.09792401641607285
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 0.0925842747092247
+      },
+      {
+        "feature": "Oil_temperature",
+        "value": 0.08391191065311432
+      },
+      {
+        "feature": "Oil_temperature_min_10m",
+        "value": 0.07975159585475922
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.05725393816828728
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.053321581333875656
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "H1_max_10m",
+        "value": 0.04703316948786231
+      },
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": 0.04187508404448361
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": 0.03572703944134776
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.032875065810036054
+      },
+      {
+        "feature": "Motor_current_max_60m",
+        "value": 0.027560471356874085
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.02281665426385613
+      }
+    ],
+    "failure_probability": 0.8799251728464431,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-05-29 23:28:00",
+    "episode_end": "2020-05-30 06:08:00",
+    "episode_minutes": 401,
+    "overlaps_failure_id": 2,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-06 20:11:00",
+    "anomaly_score": 0.0823277654478794,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 1.4110511634556346,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 34.444339752197266
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 7.899657726287842
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 7.88213586807251
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 7.843386173248291
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 6.403744220733643
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 6.241272926330566
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.7113681049827377
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.6444407455342305
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.5112437135296013
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.4651745865984091
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.44905179794229066
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.4198157599558179
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.5943701267242432
+      },
+      {
+        "feature": "DV_pressure_max_60m",
+        "value": 0.03055514395236969
+      },
+      {
+        "feature": "LPS",
+        "value": 0.028223371133208275
+      },
+      {
+        "feature": "Towers",
+        "value": 0.02793058007955551
+      },
+      {
+        "feature": "H1_std_60m",
+        "value": 0.022859793156385422
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.02002718485891819
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.08101171757562332
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.06744700456327013
+      },
+      {
+        "feature": "H1_mean_60m",
+        "value": -0.05586724069937759
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.04160956802876104
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.040634072148969726
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": -0.032410665646958416
+      }
+    ],
+    "failure_probability": 0.0823277654478794,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-06 20:09:00",
+    "episode_end": "2020-06-07 02:18:00",
+    "episode_minutes": 370,
+    "overlaps_failure_id": 3,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-08 12:36:00",
+    "anomaly_score": 0.084911252115302,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 1.455330658326009,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 40.197601318359375
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 9.526691436767578
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 9.405486106872559
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 9.165668487548828
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 7.832314968109131
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 7.660027027130127
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 0.747833508591634
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.7267873099979271
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.5246156864923696
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.4986551014825543
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.46738634876343793
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.46399731740433675
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.668402910232544
+      },
+      {
+        "feature": "DV_pressure_max_60m",
+        "value": 0.03336561471223831
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.02103165164589882
+      },
+      {
+        "feature": "LPS",
+        "value": 0.01777147874236107
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.01726035587489605
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.016322588548064232
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.08734320195559092
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.06970290090672013
+      },
+      {
+        "feature": "H1_mean_60m",
+        "value": -0.054855086355351315
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.04248418954135247
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.039857003926794345
+      },
+      {
+        "feature": "TP3_mean_10m",
+        "value": -0.027075899661818625
+      }
+    ],
+    "failure_probability": 0.084911252115302,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-08 12:16:00",
+    "episode_end": "2020-06-08 13:12:00",
+    "episode_minutes": 57,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-05-19 22:39:00",
+    "anomaly_score": 0.07171056433654291,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 1.229078363643907,
+    "largest_deviations_z": [
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 12.834352493286133
+      },
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 8.395636558532715
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 8.331037521362305
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 7.843386173248291
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 7.234791278839111
+      },
+      {
+        "feature": "DV_pressure_max_60m",
+        "value": 5.687173843383789
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_mean_10m",
+        "value": 1.10263695318779
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.8723008394296476
+      },
+      {
+        "feature": "DV_pressure",
+        "value": 0.7920661157650756
+      },
+      {
+        "feature": "DV_pressure_max_10m",
+        "value": 0.6872081126538555
+      },
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 0.5929974047763642
+      },
+      {
+        "feature": "H1_max_10m",
+        "value": 0.5399988979651925
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 0.27142617106437683
+      },
+      {
+        "feature": "DV_pressure_std_10m",
+        "value": 0.05919472128152847
+      },
+      {
+        "feature": "DV_pressure_min_10m",
+        "value": 0.05477864295244217
+      },
+      {
+        "feature": "Oil_temperature_std_60m",
+        "value": 0.037381235510110855
+      },
+      {
+        "feature": "DV_pressure_min_60m",
+        "value": 0.0352044440805912
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.03187865763902664
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": -0.1071699746902899
+      },
+      {
+        "feature": "TP3_max_60m",
+        "value": -0.10043075907824449
+      },
+      {
+        "feature": "H1_min_60m",
+        "value": -0.05099050852409404
+      },
+      {
+        "feature": "H1_max_60m",
+        "value": -0.04459590843474748
+      },
+      {
+        "feature": "H1_mean_10m",
+        "value": -0.04106444842425004
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": -0.03358283183104003
+      }
+    ],
+    "failure_probability": 0.07171056433654291,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-05-19 22:34:00",
+    "episode_end": "2020-05-19 22:50:00",
+    "episode_minutes": 17,
+    "overlaps_failure_id": null,
+    "split": "val"
+  },
+  {
+    "timestamp": "2020-06-08 13:52:00",
+    "anomaly_score": 0.071768594728582,
+    "threshold": 0.05834498959361646,
+    "score_to_threshold": 1.2300729716204153,
+    "largest_deviations_z": [
+      {
+        "feature": "LPS_duty_60m",
+        "value": 16.971710205078125
+      },
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 15.165478706359863
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 9.599320411682129
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 9.57426643371582
+      },
+      {
+        "feature": "Reservoirs_min_10m",
+        "value": -9.235669136047363
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": -9.226107597351074
+      }
+    ],
+    "isolation_forest_shap": [
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 0.662376253840566
+      },
+      {
+        "feature": "LPS_duty_60m",
+        "value": 0.6213714493147153
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": 0.5222244214807618
+      },
+      {
+        "feature": "TP3_min_60m",
+        "value": 0.47765293292553906
+      },
+      {
+        "feature": "TP3_min_10m",
+        "value": 0.46907336002679606
+      },
+      {
+        "feature": "Reservoirs_std_60m",
+        "value": 0.4341950828053706
+      }
+    ],
+    "autoencoder_error_share": [
+      {
+        "feature": "DV_pressure_std_60m",
+        "value": 0.3292118310928345
+      },
+      {
+        "feature": "H1_std_60m",
+        "value": 0.055957283824682236
+      },
+      {
+        "feature": "DV_pressure_max_60m",
+        "value": 0.05498674884438515
+      },
+      {
+        "feature": "Reservoirs_diff",
+        "value": 0.04601597040891647
+      },
+      {
+        "feature": "DV_pressure_mean_60m",
+        "value": 0.045963045209646225
+      },
+      {
+        "feature": "LPS",
+        "value": 0.04493790864944458
+      }
+    ],
+    "random_forest_shap": [
+      {
+        "feature": "TP3_min_60m",
+        "value": -0.08154649950264756
+      },
+      {
+        "feature": "Reservoirs_min_60m",
+        "value": -0.07306084851810858
+      },
+      {
+        "feature": "TP3_mean_60m",
+        "value": -0.04386998957046256
+      },
+      {
+        "feature": "TP3_std_60m",
+        "value": -0.030555659180055872
+      },
+      {
+        "feature": "Reservoirs_max_60m",
+        "value": 0.028792383650358556
+      },
+      {
+        "feature": "TP2_max_60m",
+        "value": -0.028300289692702478
+      }
+    ],
+    "failure_probability": 0.071768594728582,
+    "probability_is_calibrated": true,
+    "source_model": "random_forest",
+    "episode_start": "2020-06-08 13:44:00",
+    "episode_end": "2020-06-08 13:58:00",
+    "episode_minutes": 15,
+    "overlaps_failure_id": null,
+    "split": "val"
+  }
+]

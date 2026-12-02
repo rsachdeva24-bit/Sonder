@@ -1,0 +1,64 @@
+failure_id,early_warned,failure_detected,combined_detected,first_early_alarm,first_detection_alarm,first_alarm,lead_time_min,delay_min,detected,alarm_coverage,prefailure_alarm_coverage,failure_alarm_coverage,model,split
+2,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest,val
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.016010673782521682,0.0,0.01667824878387769,isolation_forest,val
+4,False,True,True,,2020-07-15 17:33:00,2020-07-15 17:33:00,,183.0,True,0.12020460358056266,0.0,0.17343173431734318,isolation_forest,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,autoencoder,val
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.030353569046030687,0.0,0.03161917998610146,autoencoder,val
+4,True,True,True,2020-07-15 13:31:00,2020-07-15 17:28:00,2020-07-15 13:31:00,59.0,178.0,True,0.4680306905370844,0.25,0.5645756457564576,autoencoder,test
+2,True,False,True,2020-05-29 23:26:00,,2020-05-29 23:26:00,4.0,,True,0.03913894324853229,0.03333333333333333,0.04092071611253197,lstm_autoencoder,val
+3,False,True,True,,2020-06-05 10:00:00,2020-06-05 10:00:00,,0.0,True,0.016010673782521682,0.0,0.01667824878387769,lstm_autoencoder,val
+4,False,True,True,,2020-07-15 17:25:00,2020-07-15 17:25:00,,175.0,True,0.24552429667519182,0.0,0.35424354243542433,lstm_autoencoder,test
+2,True,False,True,2020-05-29 23:28:00,,2020-05-29 23:28:00,2.0,,True,0.7690802348336595,0.016666666666666666,1.0,random_forest,val
+3,True,True,True,2020-06-05 09:59:00,2020-06-06 20:09:00,2020-06-05 09:59:00,1.0,2049.0,True,0.9449633088725817,0.008333333333333333,0.9840166782487839,random_forest,val
+4,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest,test
+2,True,False,True,2020-05-29 23:27:00,,2020-05-29 23:27:00,3.0,,True,0.7710371819960861,0.025,1.0,logistic_regression,val
+3,True,True,True,2020-06-05 09:58:00,2020-06-06 20:54:00,2020-06-05 09:58:00,2.0,2094.0,True,0.9139426284189459,0.016666666666666666,0.95135510771369,logistic_regression,val
+4,False,True,True,,2020-07-15 14:52:00,2020-07-15 14:52:00,,22.0,True,0.1815856777493606,0.0,0.26199261992619927,logistic_regression,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|static,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.016010673782521682,0.0,0.01667824878387769,isolation_forest|static,stream
+4,False,True,True,,2020-07-15 17:33:00,2020-07-15 17:33:00,,183.0,True,0.12020460358056266,0.0,0.17343173431734318,isolation_forest|static,stream
+4,False,True,True,,2020-07-15 17:33:00,2020-07-15 17:33:00,,183.0,True,0.12020460358056266,0.0,0.17343173431734318,isolation_forest|static,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|drift_monitor,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.016010673782521682,0.0,0.01667824878387769,isolation_forest|drift_monitor,stream
+4,False,True,True,,2020-07-15 17:33:00,2020-07-15 17:33:00,,183.0,True,0.12020460358056266,0.0,0.17343173431734318,isolation_forest|drift_monitor,stream
+4,False,True,True,,2020-07-15 17:33:00,2020-07-15 17:33:00,,183.0,True,0.12020460358056266,0.0,0.17343173431734318,isolation_forest|drift_monitor,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|drift_recalibrate,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.00867244829886591,0.0,0.009034051424600417,isolation_forest|drift_recalibrate,stream
+4,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|drift_recalibrate,stream
+4,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|drift_recalibrate,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|drift_retrain,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.005670446964643095,0.0,0.00590687977762335,isolation_forest|drift_retrain,stream
+4,False,True,True,,2020-07-15 17:29:00,2020-07-15 17:29:00,,179.0,True,0.22762148337595908,0.0,0.3284132841328413,isolation_forest|drift_retrain,stream
+4,False,True,True,,2020-07-15 17:29:00,2020-07-15 17:29:00,,179.0,True,0.22762148337595908,0.0,0.3284132841328413,isolation_forest|drift_retrain,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,isolation_forest|periodic_retrain,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.007004669779853236,0.0,0.007296733842946491,isolation_forest|periodic_retrain,stream
+4,False,True,True,,2020-07-15 18:21:00,2020-07-15 18:21:00,,231.0,True,0.09974424552429667,0.0,0.14391143911439114,isolation_forest|periodic_retrain,stream
+4,False,True,True,,2020-07-15 18:21:00,2020-07-15 18:21:00,,231.0,True,0.09974424552429667,0.0,0.14391143911439114,isolation_forest|periodic_retrain,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,autoencoder|static,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.030353569046030687,0.0,0.03161917998610146,autoencoder|static,stream
+4,True,True,True,2020-07-15 13:31:00,2020-07-15 17:28:00,2020-07-15 13:31:00,59.0,178.0,True,0.4680306905370844,0.25,0.5645756457564576,autoencoder|static,stream
+4,True,True,True,2020-07-15 13:31:00,2020-07-15 17:28:00,2020-07-15 13:31:00,59.0,178.0,True,0.4680306905370844,0.25,0.5645756457564576,autoencoder|static,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,autoencoder|drift_monitor,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.030353569046030687,0.0,0.03161917998610146,autoencoder|drift_monitor,stream
+4,True,True,True,2020-07-15 13:31:00,2020-07-15 17:28:00,2020-07-15 13:31:00,59.0,178.0,True,0.4680306905370844,0.25,0.5645756457564576,autoencoder|drift_monitor,stream
+4,True,True,True,2020-07-15 13:31:00,2020-07-15 17:28:00,2020-07-15 13:31:00,59.0,178.0,True,0.4680306905370844,0.25,0.5645756457564576,autoencoder|drift_monitor,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,autoencoder|drift_recalibrate,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.01801200800533689,0.0,0.018763029881862403,autoencoder|drift_recalibrate,stream
+4,False,True,True,,2020-07-15 14:43:00,2020-07-15 14:43:00,,13.0,True,0.2864450127877238,0.0,0.4132841328413284,autoencoder|drift_recalibrate,stream
+4,False,True,True,,2020-07-15 14:43:00,2020-07-15 14:43:00,,13.0,True,0.2864450127877238,0.0,0.4132841328413284,autoencoder|drift_recalibrate,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,autoencoder|drift_retrain,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.013675783855903937,0.0,0.014246004169562195,autoencoder|drift_retrain,stream
+4,False,True,True,,2020-07-15 14:48:00,2020-07-15 14:48:00,,18.0,True,0.4373401534526854,0.0,0.6309963099630996,autoencoder|drift_retrain,stream
+4,False,True,True,,2020-07-15 14:48:00,2020-07-15 14:48:00,,18.0,True,0.4373401534526854,0.0,0.6309963099630996,autoencoder|drift_retrain,test
+2,False,False,False,,,,,,False,0.0,0.0,0.0,autoencoder|periodic_retrain,stream
+3,False,True,True,,2020-06-06 19:56:00,2020-06-06 19:56:00,,2036.0,True,0.020346897931954638,0.0,0.0211952744961779,autoencoder|periodic_retrain,stream
+4,False,True,True,,2020-07-15 15:33:00,2020-07-15 15:33:00,,63.0,True,0.3248081841432225,0.0,0.46863468634686345,autoencoder|periodic_retrain,stream
+4,False,True,True,,2020-07-15 15:33:00,2020-07-15 15:33:00,,63.0,True,0.3248081841432225,0.0,0.46863468634686345,autoencoder|periodic_retrain,test
+2,False,True,True,,2020-05-30 00:20:00,2020-05-30 00:20:00,,50.0,True,0.6653620352250489,0.0,0.8695652173913043,random_forest|rf_static,stream
+3,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest|rf_static,stream
+4,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest|rf_static,stream
+4,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest|rf_static,test
+2,False,True,True,,2020-05-30 00:40:00,2020-05-30 00:40:00,,70.0,True,0.6262230919765166,0.0,0.8184143222506394,random_forest|rf_adaptive,stream
+3,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest|rf_adaptive,stream
+4,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest|rf_adaptive,stream
+4,False,False,False,,,,,,False,0.0,0.0,0.0,random_forest|rf_adaptive,test
